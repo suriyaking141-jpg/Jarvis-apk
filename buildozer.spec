@@ -5,7 +5,8 @@ package.domain = org.jarvis.app
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 0.1
-requirements = python3,kivy,requests,urllib3,c
+requirements = 
+python3,kivy,requests,urllib3,c
 ertifi,idna,charset-normalize
 orientation = portrait
 fullscreen = 0
