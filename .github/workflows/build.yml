@@ -76,9 +76,6 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANDROID_HOME: /home/runner/.buildozer/android/platform/android-sdk
           ANDROID_SDK_ROOT: /home/runner/.buildozer/android/platform/android-sdk
-          ANDROID_NDK: ""
-          ANDROID_NDK_HOME: ""
-          ANDROID_NDK_LATEST_HOME: ""
         run: |
-          unset ANDROID_NDK ANDROID_NDK_HOME ANDROID_NDK_LATEST_HOME
-          buildozer -v android debug
+          rm -rf .buildozer/android/platform/build-arm64-v8a_armeabi-v7a
+          buildozer android debug
