@@ -21,14 +21,7 @@ jobs:
       - name: Build APK
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: |
-          buildozer android debug || true
-          SDK_DIR="$HOME/.buildozer/android/platform/android-sdk"
-          SDKMANAGER=$(find "$SDK_DIR" -name "sdkmanager" 2>/dev/null | head -n 1)
-          if [ -n "$SDKMANAGER" ]; then
-            yes | "$SDKMANAGER" --sdk_root="$SDK_DIR" "platforms;android-33" "build-tools;33.0.2" || true
-          fi
-          buildozer android debug
+        run: buildozer android debug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
