@@ -1,4 +1,4 @@
-name: Build Jarvis APK
+herename: Build Jarvis APK
 
 on:
   workflow_dispatch:
@@ -27,4 +27,3 @@ jobs:
         with:
           name: jarvis-apk
           path: bin/*.apk
-￼Enter
